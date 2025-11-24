@@ -1,0 +1,32 @@
+[project]
+name = "code-glossary"
+version = "0.0.1"
+dependencies = []
+requires-python = ">=3.13"
+authors = [
+  {name = "Eric Schles", },
+]
+maintainers = [
+  {name = "Eric Schles"}
+]
+description = ""
+readme = "README.md"
+license = "MIT"
+license-files = ["LICEN[CS]E.*"]
+keywords = []
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python"
+]
+
+[build-system]
+requires = ["uv_build >= 0.9.9, <0.10.0"]
+build-backend = "uv_build"
+
+
+[project.urls]
+Documentation = "https://readthedocs.org"
+Repository = "https://github.com/me/spam.git"
+"Bug Tracker" = "https://github.com/EricSchles/code_glossary"
+Changelog = "https://github.com/EricSchles/code_glossary/main/CHANGELOG.md"
+
